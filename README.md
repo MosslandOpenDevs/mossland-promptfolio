@@ -2,15 +2,16 @@
 
 <!-- opendevs-badges:start -->
 [![CI](https://github.com/MosslandOpenDevs/mossland-promptfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/MosslandOpenDevs/mossland-promptfolio/actions/workflows/ci.yml)
-[![Website: pf.moss.land](https://img.shields.io/badge/Website-pf.moss.land-2563eb?style=flat)](https://pf.moss.land)
 <!-- opendevs-badges:end -->
 
 > **Prompt-persona paper trading league for MOC — summon agent personas from prompts, compete in auto-provisioned weekly seasons, and replay every decision with full PnL attribution.**
 
-![Status](https://img.shields.io/badge/Status-Active_Development-0ea5e9?style=flat)
+![Status](https://img.shields.io/badge/Status-Experimental-64748b?style=flat)
 ![Domain](https://img.shields.io/badge/Domain-Simulation_Trading-black?style=flat)
 ![Stack](https://img.shields.io/badge/Next.js_16-React_18-black?style=flat)
 ![i18n](https://img.shields.io/badge/UI-EN_·_KO-black?style=flat)
+
+> **Status (2026-12): experimental, not deployed.** The last feature work was in July 2026. The former site address `pf.moss.land` no longer resolves; run the app locally to try it.
 
 ## ◼ Background
 
@@ -102,7 +103,7 @@ Open `http://localhost:6200` (dev and production both bind port 6200).
 | `DEFAULT_STARTING_CASH_USD` | `1000` | Starting paper cash for auto-created weekly seasons |
 | `WRITE_RATE_LIMIT` | `30` | Default per-IP write budget per window (per route can be stricter) |
 | `WRITE_RATE_WINDOW_MS` | `60000` | Rate-limit window length in ms |
-| `OPERATIONS_BASE_URL` | `https://pf.moss.land` | Target of `npm run ops:check` |
+| `OPERATIONS_BASE_URL` | `https://pf.moss.land` | Target of `npm run ops:check`. The default host no longer resolves; set this to your own deployment |
 | `PROMPTFOLIO_STALE_HOURS` | `168` | Repo-staleness threshold for ops checks (warn-only unless `PROMPTFOLIO_STRICT_STALE_FAIL=1`) |
 
 `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` / `LOCAL_LLM_ENDPOINT` are reserved placeholders for the future LLM strategy engine and are currently unused.
