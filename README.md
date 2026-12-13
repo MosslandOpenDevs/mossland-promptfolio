@@ -151,3 +151,7 @@ No real funds, no custody, no execution. Nothing here is financial advice.
 
 No open-source license has been declared yet (`package.json` is `private`).
 All rights reserved until a license file is added.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the December 2026 project status update) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
